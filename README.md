@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Harshitha C J 👋
 
-<!--
-**harshitha-cj-21/harshitha-cj-21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science and Engineering Student at Malnad College of Engineering, Hassan.
 
-Here are some ideas to get you started:
+🌱 Passionate about learning new technologies and developing my programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Currently Learning
+- Python
+- Java
+- Data Structures and Algorithms
+- SQL
+- Git and GitHub
+
+## 🚀 Projects
+- A Hybrid Quantum-Classical Approach for Early Heart Disease Prediction
+
+## 📚 Areas of Interest
+- Software Development
+- Machine Learning
+- Database Management Systems
+
+## 🎯 Goal
+To continuously improve my technical skills and begin my career in the IT industry.
